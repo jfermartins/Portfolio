@@ -90,14 +90,14 @@ const projectsData = [
         deploy: "https://alan-motos.netlify.app/",
     },
     {
-        name: "Portfólio Profissional",
+        name: "Studio Linda Mulher",
         src: "/studio-linda-mulher.PNG",
-        description: "Portfólio de engenharia de software desenvolvido com React, Tailwind CSS e TypeScript.",
+        description: "Website responsivo e interface de agendamento desenvolvidos para o salão Studio Linda Mulher, com foco em apresentação de serviços e experiência mobile.",
         github: "https://github.com/jfermartins",
         deploy: "https://portifolio-jane.netlify.app/",
     },
     {
-        name: "Projeto Netlify",
+        name: "Portfólio Pessoal",
         src: "/portfolio.PNG",
         description: "Aplicação web moderna integrada e publicada no ecossistema Netlify.",
         github: "https://github.com/jfermartins",
@@ -109,6 +109,20 @@ const projectsData = [
         description: "Aplicativo Android para apoiar pessoas com deficiências ocultas e autismo, com informações de apoio e identificação controladas pela própria pessoa.",
         github: "https://github.com/jfermartins/MeuGirassol",
         deploy: "https://github.com/jfermartins/MeuGirassol/releases",
+    },
+    {
+        name: "Foods Katia",
+        src: "/foodsKatia.PNG",
+        description: "Aplicação web para divulgação de serviços de comida e cachorro quente.",
+        github: "https://github.com/jfermartins/Foods-Katia",
+        deploy: "https://foods-katia.netlify.app/",
+    },
+        {
+        name: "MG Tech informática",
+        src: "/MGTech-informatica.PNG",
+        description: "MG Tech Informática — Site institucional one-page desenvolvido com React, Vite, Tailwind, TypeScript, HTML, CSS e JavaScript para apresentar os pilares da MG Tech (suporte/manutenção de computadores e automação/desenvolvimento web e Android), o projeto social gratuito Meu Girassol, a equipe e a localização com mapa integrado. Layout responsivo com alternância de contraste (dark/light), navegação fluida e publicação na Netlify.",
+        github: "https://github.com/jfermartins/MGTech-informatica",
+        deploy: "https://mgtechinformatica.netlify.app/",
     },
 ];
 
